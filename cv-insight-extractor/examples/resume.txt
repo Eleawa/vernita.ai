@@ -1,0 +1,29 @@
+Jane Doe
+Senior Software Engineer
+jane.doe@example.com | +1 (415) 555-0198 | linkedin.com/in/janedoe | github.com/janedoe
+
+SUMMARY
+Backend engineer with eight years of experience designing APIs, data pipelines, and cloud infrastructure for high-growth teams.
+
+SKILLS
+Python, TypeScript, JavaScript, FastAPI, Django, React, PostgreSQL, Redis, Docker, Kubernetes, AWS, Terraform, Git, CI/CD, Agile
+
+EXPERIENCE
+Senior Software Engineer | Acme Technologies | San Francisco, CA
+Jan 2021 - Present
+- Led migration of the billing platform to Kubernetes, cutting infrastructure costs by 32%.
+- Built high-throughput REST APIs in Python and FastAPI serving 12M requests/day.
+- Mentored four engineers and introduced trunk-based development.
+
+Software Engineer | Beta Labs | Remote
+Jun 2018 - Dec 2020
+- Designed ETL pipelines with Airflow and PostgreSQL processing 2TB per day.
+- Developed React dashboards used by 500+ internal customers.
+- Automated deployments with Docker, GitHub Actions, and Terraform.
+
+EDUCATION
+BSc Computer Science, University of California, Berkeley
+2012 - 2016
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - Associate
